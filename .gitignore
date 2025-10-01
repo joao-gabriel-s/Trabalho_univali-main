@@ -1,0 +1,284 @@
+# ========================================
+# EasyRent - .gitignore
+# Projeto: Sistema de Locação de Veículos
+# Frontend: React + TypeScript + Vite
+# Backend: Node.js + Express + Prisma
+# Deploy: Railway
+# ========================================
+
+# ==========================================
+# DEPENDÊNCIAS E MÓDULOS
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# ARQUIVOS DE AMBIENTE E CONFIGURAÇÃO
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.production
+.env.staging
+
+# ==========================================
+# BUILDS E DISTRIBUIÇÃO
+# ==========================================
+/frontend/dist/
+/frontend/build/
+/backend/dist/
+/backend/build/
+/backend/generated/
+
+# ==========================================
+# CACHE E TEMPORÁRIOS
+# ==========================================
+.cache/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+.turbo/
+.swc/
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# LOGS
+# ==========================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# RUNTIME DATA
+# ==========================================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# COVERAGE E TESTES
+# ==========================================
+lib-cov
+coverage/
+*.lcov
+.nyc_output
+.coverage/
+.jest/
+test-results/
+playwright-report/
+test-results/
+
+# ==========================================
+# PRISMA
+# ==========================================
+/backend/prisma/dev.db
+/backend/prisma/dev.db-journal
+/backend/prisma/migrations/dev.db*
+
+# ==========================================
+# UPLOADS E ARQUIVOS TEMPORÁRIOS
+# ==========================================
+/backend/uploads/
+/frontend/public/uploads/
+/backend/tmp/
+/frontend/tmp/
+*.tmp
+*.temp
+
+# ==========================================
+# EDITORES E IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# SISTEMA OPERACIONAL
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# TYPESCRIPT
+# ==========================================
+*.tsbuildinfo
+.tsbuildinfo
+
+# ==========================================
+# ESLINT E PRETTIER
+# ==========================================
+.eslintcache
+.prettiercache
+
+# ==========================================
+# YARN
+# ==========================================
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ==========================================
+# PACKAGE MANAGERS
+# ==========================================
+# package-lock.json  # Necessário para npm ci no Railway
+yarn.lock
+pnpm-lock.yaml
+
+# ==========================================
+# DOCKER (se usado localmente)
+# ==========================================
+.docker/
+docker-compose.override.yml
+
+# ==========================================
+# RAILWAY ESPECÍFICO
+# ==========================================
+.railway/
+railway.json
+.railway.json
+
+# ==========================================
+# CERTIFICADOS E CHAVES
+# ==========================================
+*.pem
+*.key
+*.crt
+*.cert
+
+# ==========================================
+# BACKUP E DUMPS
+# ==========================================
+*.sql
+*.dump
+*.backup
+*.bak
+
+# ==========================================
+# ARQUIVOS DE CONFIGURAÇÃO LOCAL
+# ==========================================
+.local
+.vscode/settings.json
+.vscode/launch.json
+
+# ==========================================
+# STORYBOOK
+# ==========================================
+storybook-static/
+
+# ==========================================
+# NEXT.JS (se usado)
+# ==========================================
+.next/
+out/
+
+# ==========================================
+# NUXT.JS (se usado)
+# ==========================================
+.nuxt/
+.output/
+
+# ==========================================
+# ARQUIVOS ESPECÍFICOS DO PROJETO
+# ==========================================
+# Documentação temporária
+/docs/temp/
+/temp/
+/tmp/
+
+# Scripts de desenvolvimento local
+/scripts/local/
+dev-scripts/
+
+# Arquivos de configuração de desenvolvimento
+config.local.*
+settings.local.*
+
+# ==========================================
+# MONOREPO E WORKSPACE
+# ==========================================
+.turbo/
+.nx/cache
+
+# ==========================================
+# MICROFRONTENDS
+# ==========================================
+.module-federation/
+
+# ==========================================
+# PERFORMANCE E PROFILING
+# ==========================================
+.clinic/
+profile/
+*.cpuprofile
+*.heapprofile
+*.heapsnapshot
+
+# ==========================================
+# SECURITY SCANS
+# ==========================================
+.snyk
+
+# ==========================================
+# OUTROS FRAMEWORKS
+# ==========================================
+.svelte-kit/
+.astro/
+
+# ==========================================
+# FERRAMENTAS DE BUILD
+# ==========================================
+.rollup.cache/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# ==========================================
+# ARQUIVOS GERADOS AUTOMATICAMENTE
+# ==========================================
+CHANGELOG.md
+VERSION
+.version
+
+# ==========================================
+# PASTAS DE ASSETS GRANDES (OPCIONAL)
+# ==========================================
+# Descomente se tiver assets muito grandes
+# /frontend/public/assets/videos/
+# /frontend/public/assets/large-images/
+
+# ==========================================
+# FIM DO .gitignore
+# ==========================================

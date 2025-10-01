@@ -1,0 +1,65 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Marca {
+  id        Int      @id @default(autoincrement())
+  descricao String   @unique
+  modelos   Modelo[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Modelo {
+  id        Int      @id @default(autoincrement())
+  descricao String
+  marcaId   Int
+  marca     Marca    @relation(fields: [marcaId], references: [id], onDelete: Cascade)
+  carros    Carro[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Carro {
+  id          Int       @id @default(autoincrement())
+  descricao   String
+  ano         Int
+  cor         String
+  observacoes String?
+  modeloId    Int
+  modelo      Modelo    @relation(fields: [modeloId], references: [id], onDelete: Cascade)
+  locacoes    Locacao[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Usuario {
+  id         Int       @id @default(autoincrement())
+  nome       String
+  email      String    @unique
+  senhaHash  String
+  locacoes   Locacao[]
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+}
+
+model Locacao {
+  id            Int       @id @default(autoincrement())
+  carroId       Int
+  carro         Carro     @relation(fields: [carroId], references: [id], onDelete: Restrict)
+  clienteId     Int
+  cliente       Usuario   @relation(fields: [clienteId], references: [id], onDelete: Restrict)
+  dataRetirada  DateTime
+  dataDevolucao DateTime
+  valor         Decimal   @db.Decimal(10, 2)
+  observacoes   String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([carroId, dataRetirada, dataDevolucao])
+}
